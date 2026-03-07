@@ -1,0 +1,11 @@
+bin/, obj/
+node_modules/
+*.db, *.db-shm, *.db-wal
+appsettings.*.json
+
+tests/security/zap/reports/
+tests/performance/jmeter/results/
+.env
+analytics/powerbi/dashboard.pbix
+
+terraform.tfvars, .terraform/, *.tfstate*
